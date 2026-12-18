@@ -1,6 +1,6 @@
 {
-  "id": "pf2e-distribute-coins",
-  "title": "PF2e Distribute Coins",
+  "id": "pf2e-distribute-coins-dev",
+  "title": "PF2e Distribute Coins (Dev)",
   "description": "Module allowing players to distribute coins among party members in PF2e.",
   "version": "0.2.0",
   "compatibility": {

@@ -1,3 +1,5 @@
+import { modulePath } from "./constants.js";
+
 /**
  * Distribute coins from a party actor to all player characters in the world.
  * @param {string} partyActorId - The ID of the party actor
@@ -80,7 +82,7 @@ export async function distributeCoinsToParty(partyActorId) {
         totalDistributedGP
     };
     // Render template and send chat message
-    const message = await foundry.applications.handlebars.renderTemplate("modules/pf2e-distribute-coins/templates/distribute-coins-message.hbs", templateData);
+    const message = await foundry.applications.handlebars.renderTemplate(modulePath("templates/distribute-coins-message.hbs"), templateData);
     ChatMessage.create({
         user: game.user.id,
         style: CONST.CHAT_MESSAGE_STYLES.OTHER,

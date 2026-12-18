@@ -1,3 +1,4 @@
+import { modulePath } from "./constants.js";
 import { emitDistributeCoinsSocket } from "./socket.js";
 
 export async function setupDistributeButton(app, html) {
@@ -6,7 +7,7 @@ export async function setupDistributeButton(app, html) {
         let currencyDiv = html.find('.currency');
         if (!currencyDiv.length) currencyDiv = html;
         // Render the button template
-        const buttonHtml = await renderTemplate("modules/pf2e-distribute-coins/html/distribute-coins.html", {});
+        const buttonHtml = await renderTemplate(modulePath("html/distribute-coins.html"), {});
         const distributeButton = $(buttonHtml);
         distributeButton.on('click', async (event) => {
             event.preventDefault();
